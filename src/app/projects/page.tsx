@@ -25,6 +25,20 @@ export default function Projects() {
       <h1>Projects</h1>
 
       <div className="card">
+        <h2>ESP32 WiFi HVAC System Control Unit</h2>
+        <p> August 2023 - Present</p>
+        <p>
+          Designed and created software for custom ESP32 PCBs to monitor HVAC usage and overall system control with smart WiFi features. Designed water and dust resistant component housing for safe usage.
+        </p>
+        <div className="card-meta">
+          <div>
+            <div className="image-row">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div className="card">
         <h2>Smart Irrigation System - "Plant Doctor"</h2>
         <p>ECE 167 | February 2026 - March 2026</p>
         <p>
@@ -32,7 +46,6 @@ export default function Projects() {
         </p>
         <div className="card-meta">
           <div>
-            <div className="card-section-title">Images</div>
             <div className="image-row">
             </div>
           </div>
@@ -41,7 +54,7 @@ export default function Projects() {
 
       <div className="card">
         <h2>Cadence EDA</h2>
-        <p>ECE 174 | January 2026 - Present</p>
+        <p>ECE 174 | January 2026 - March 2026</p>
         <p>
           In ECE 174, I have been working extensively with Cadence tools to design, analyze, and verify analog and mixed-signal circuits. My work so far has involved schematic capture in Cadence Capture, circuit simulation and analysis, and iterative refinement based on performance metrics such as gain, bandwidth, stability, and operating point behavior. I have focused on translating theoretical circuit concepts into implementable designs, validating functionality through simulation, and debugging design issues at the schematic level. The course has emphasized disciplined circuit design methodology, attention to device-level behavior, and verification prior to layout, strengthening my practical skills in professional EDA workflows. As a culminating project, I independently designed and fabricated a single-board solar-powered battery charger featuring discrete analog power electronics, MOSFET-based switching circuitry, and custom PCB layout. This project strengthened my understanding of end-to-end hardware development, from circuit conception and simulation to PCB manufacturing and physical assembly.
         </p>
