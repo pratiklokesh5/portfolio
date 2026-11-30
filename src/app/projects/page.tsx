@@ -25,10 +25,24 @@ export default function Projects() {
       <h1>Projects</h1>
 
       <div className="card">
+        <h2>Automated Vascular Scanner</h2>
+        <p> ECE129 Senior Capstone Project | September 2026 - Present</p>
+        <p>
+          Designing and building an automated, non-contact infrared vein-scanning gantry system for my UCSC Electrical Engineering capstone to improve first-attempt needle placement during blood draws and IV insertions. The system integrates multi-spectral near-infrared imaging, OpenCV computer vision processing, and a motorized two-axis gantry to map subsurface vasculature and project a precision laser target onto optimal venipuncture sites. By combining custom power distribution and sensor-interfacing PCBs, embedded microcontroller actuation, and real-time image calibration, the prototype reduces procedure time, supply waste, and patient discomfort across diverse skin tones and difficult-to-locate veins.
+        </p>
+        <div className="card-meta">
+          <div>
+            <div className="image-row">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div className="card">
         <h2>ESP32 WiFi HVAC System Control Unit</h2>
         <p> August 2023 - Present</p>
         <p>
-          Designed and created software for custom ESP32 PCBs to monitor HVAC usage and overall system control with smart WiFi features. Designed water and dust resistant component housing for safe usage.
+          Engineered an end-to-end IoT solution for HVAC monitoring and control using custom ESP32 PCBs. Developed the embedded firmware for real-time usage tracking and Wi-Fi-enabled smart controls, while designing a ruggedized, water- and dust-resistant enclosure to ensure safe, reliable deployment in demanding environments.
         </p>
         <div className="card-meta">
           <div>
